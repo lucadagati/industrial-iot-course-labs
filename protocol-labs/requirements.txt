@@ -1,0 +1,8 @@
+paho-mqtt<2
+aiocoap
+autobahn[asyncio]
+flask
+flask-restful
+python-can<5
+PyQt5
+getch
