@@ -59,8 +59,8 @@ Every exercise is a pair (or a single) of Python scripts that talk through some 
 ## 4. Installation
 
 ```bash
-git clone git@github.com:lucadagati/industrial-iot-protocol-labs.git
-cd industrial-iot-protocol-labs
+git clone https://github.com/lucadagati/industrial-iot-course-labs.git
+cd industrial-iot-course-labs/protocol-labs
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt

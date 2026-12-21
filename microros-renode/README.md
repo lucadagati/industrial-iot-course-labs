@@ -36,8 +36,8 @@ Behaviour:
 ## Installation
 
 ```bash
-git clone https://github.com/lucadagati/ot-network-microros-renode.git
-cd ot-network-microros-renode
+git clone https://github.com/lucadagati/industrial-iot-course-labs.git
+cd industrial-iot-course-labs/microros-renode
 docker build -t microros-renode .          # 10-15 min, downloads ROS 2 Humble desktop and Renode
 docker compose up -d                        # or: docker-compose up -d
 docker compose exec microros-renode bash    # shell inside the container, /workspace = repo
